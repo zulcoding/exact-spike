@@ -1,0 +1,123 @@
+Compiling the build tools. This can take a few minutes, and later builds reuse them.
+exact: building for Android...
+exact: building for Android: 13 s
+exact: building for Android: 23 s
+exact: building for Android: 33 s
+exact: building for Android: 43 s
+exact: building for Android: 53 s
+exact: building for Android: 63 s
+exact: building for Android: 73 s
+exact: building for Android: 83 s
+exact: building for Android: 93 s
+exact: building for Android: 103 s
+exact: building for Android: 113 s
+exact: building for Android: 123 s
+exact: building for Android: 133 s
+exact: building for Android: 143 s
+exact: building for Android: 153 s
+exact: building for Android: 163 s
+exact: building for Android: 173 s
+exact: building for Android: 183 s
+exact: building for Android: 193 s
+exact: building for Android: 203 s
+exact: building for Android: 213 s
+exact: building for Android: 223 s
+exact: building for Android: 233 s
+exact: building for Android: 243 s
+exact: building for Android: 253 s
+exact: building for Android: 263 s
+exact: building for Android: 273 s
+exact: building for Android: 283 s
+exact: building for Android: 293 s
+exact: building for Android: 303 s
+exact: building for Android: 313 s
+exact: building for Android: 323 s
+exact: building for Android: 333 s
+exact: building for Android: 343 s
+exact: building for Android: 353 s
+exact: building for Android: 363 s
+exact: building for Android: 373 s
+exact: building for Android: 383 s
+exact: building for Android: 393 s
+exact: building for Android: 403 s
+exact: building for Android: 413 s
+exact: building for Android: 423 s
+exact: building for Android: 433 s
+exact: building for Android: 443 s
+exact: building for Android: 453 s
+exact: building for Android: 463 s
+exact: building for Android: 473 s
+exact: building for Android: 483 s
+exact: building for Android: 493 s
+exact: building for Android: 503 s
+exact: building for Android: 513 s
+[1/6] Compiling Contract plan from /home/runner/work/exact-spike/exact-spike/my-hello/app.contract...
+[2/6] Building libexact_android.so (aarch64-linux-android, profile=host-dev)...
+Compiling the build tools. This can take a few minutes, and later builds reuse them.
+exact: building for Android: 523 s
+exact: building for Android: 533 s
+exact: building for Android: 543 s
+exact: building for Android: 553 s
+Compiling the Android host for development, with features for later edits. This takes a few minutes, and later builds reuse it.
+exact: building for Android: 563 s
+exact: building for Android: 573 s
+exact: building for Android: 583 s
+exact: building for Android: 593 s
+exact: building for Android: 603 s
+exact: building for Android: 613 s
+exact: building for Android: 623 s
+exact: building for Android: 633 s
+exact: building for Android: 643 s
+exact: building for Android: 653 s
+exact: building for Android: 663 s
+exact: building for Android: 673 s
+exact: building for Android: 683 s
+exact: building for Android: 693 s
+exact: building for Android: 703 s
+exact: building for Android: 713 s
+exact: building for Android: 723 s
+exact: building for Android: 733 s
+exact: building for Android: 743 s
+exact: building for Android: 753 s
+exact: building for Android: 763 s
+exact: building for Android: 773 s
+exact: building for Android: 783 s
+exact: building for Android: 793 s
+exact: building for Android: 803 s
+exact: building for Android: 813 s
+exact: building for Android: 823 s
+exact: building for Android: 833 s
+exact: building for Android: 843 s
+exact: building for Android: 853 s
+exact: building for Android: 863 s
+exact: building for Android: 873 s
+exact: building for Android: 883 s
+exact: building for Android: 893 s
+exact: building for Android: 903 s
+exact: building for Android: 913 s
+exact: building for Android: 923 s
+exact: building for Android: 933 s
+exact: building for Android: 943 s
+exact: building for Android: 953 s
+[2e/6] Building libexact_sound.so...
+exact: building for Android: 963 s
+[3/6] Compiling Kotlin/Java sources...
+exact: building for Android: 973 s
+exact: building for Android: 983 s
+exact: building for Android: 993 s
+exact: building for Android took 999 s
+error[build.android-refused] finding: The Android builder could not package the app
+  [build.android-refused] Android build failed (exit status: 1).
+android/hybrid/app/src/main/java/exact/android/hover/HoverLook.kt:228:27: error: returns are prohibited in functions with expression body and without explicit return type. Use block body '{...}' or add an explicit return type.
+            if (!painted) return
+                          ^^^^^^
+  lost      No new Android APK was published.
+  fix       Retry after resolving the build errors: exact build android [a step to complete]
+  doc       diag/REFERENCE.md#build.android-refused
+
+next:
+  exact build android  Retry after resolving the build errors [a step to complete]
+
+findings (exit 1) · exact 0.1.0 · 999401 ms
+receipt: exact build android
+input:   {"args":{"build-number":null,"bundle-id":null,"device":null,"expect":null,"host-pack":null,"notary-profile":null,"out":null,"profile":null,"provisioning-profile":null,"sdk":null,"sign-identity":null,"store-input":null,"version":null},"flags":{"allow-unpinned-host-pack":false,"dmg":false,"export-host-pack":false,"help":false,"json":false,"link-resources":false,"plan":false,"release":false,"strict":false,"unsigned":false},"host":"android","target":null}

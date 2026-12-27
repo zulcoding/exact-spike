@@ -1,0 +1,76 @@
+exact: Exact's one command.
+
+Usage: exact <verb> [host] [target] [--flag]...
+
+Verbs:
+  help             Print help for exact or for one verb.
+  version          Print exact's version.
+  ops              Print the operation table and each operation's schemas.
+  explain          List diagnostic ids or explain one.
+  fix              Apply the machine-applicable fixes in a file of records.
+  cache            Inspect and prune native development products.
+  governs          Print the LLPs, properties, decisions and checks that govern a path.
+  open             Open a URL. Start a session if needed.
+  press            Press the node with a test id, as one turn.
+  type             Set a field's text, as one turn.
+  back             Go Back, as the platform's Back does.
+  show             Read screen or node text.
+  select           Select a mounted node in the development session.
+  deselect         Clear the development session's selection.
+  requests         List the work the app released that is not yet answered.
+  answer           Answer one outstanding request with a response file or a failure.
+  wait             Wait for a condition or handle.
+  provenance       Look up the compiler nodes at a source place or test id.
+  lookup           List the nodes on screen a source place's declaration made.
+  inspect          Inspect a node's source, styles and layout.
+  set-token        Set a Forma token or dial.
+  set-style        Set or remove an authored style literal on an element.
+  undo             Undo the session's last accepted source edit.
+  reopen           Reopen a checkpoint: a fresh engine replayed to it.
+  style            Print the value a style property has on a node.
+  close            End the session, or close one of its hosts.
+  record           Read turns or record live iOS frames.
+  why              Explain a request, state, node, style or build target from its record.
+  scroll           Scroll a container.
+  clock            Advance the session clock.
+  studio declare   Declare scenarios from a JSON file without launching them.
+  studio select    Make a declared scenario live.
+  studio deselect  Close a live scenario and keep its preview.
+  studio input     Send an input to a live scenario, selecting it first.
+  studio edit      Check one token edit and send it to every live copy.
+  studio tick      Finish and start stale previews within the refresh bound.
+  studio show      Read the board as the Studio interface JSON.
+  checkpoint       Read the session checkpoint.
+  leases           List machine leases across sessions and worktrees.
+  handles          List this session's long work and its verdicts.
+  test             Run Contract tests in fresh sessions.
+  verify           Check hostless app facts and print a receipt.
+  update           Move the app's toolchain pin to the qualified release.
+  dev              Preview the app with live reload and platform shortcuts.
+  fmt              Format a Contract source file without changing literal spelling.
+  lsp              Serve Contract editors over standard input and output.
+  check            Check Contract files and host admission or emit editor grammars.
+  setup            Check host prerequisites.
+  release          Inspect, sign or stage a mobile release.
+  build            Build Web, Mac, Linux or Windows, stamp iOS, or export mobile packages.
+  keys             Create an offline trust root and release keys.
+  sign             Sign an approved update manifest offline.
+  push             Check, stage or publish local updates.
+  symbolicate      Resolve a release fault record offline against a sidecar symbol archive.
+  migrate          Inspect an Exact 2 project or migrate one Contract file.
+  feedback         Capture, audit, stage, and submit Authoring Diaries v2 feedback.
+  module           Manage app-owned modules.
+
+Hosts: web, ios, macos, android, linux, windows, watchos, tvos. Each verb's help names the hosts it runs on.
+
+Flags, for every verb:
+  --json    Print the result envelope as JSON.
+  --strict  Count warnings: one makes the verdict `findings`.
+  --help    Print the verb's help; the same as `exact help <verb>`.
+
+Exit codes: 0 pass, 1 findings, 2 usage, 3 environment, 4 internal error.
+`exact help <verb>` describes a verb; `exact ops` prints the table with its schemas.
+
+pass (exit 0) · exact 0.1.0 · 0 ms
+receipt: exact --help
+input:   {"args":{},"flags":{"help":true,"json":false,"strict":false},"host":null,"target":null}

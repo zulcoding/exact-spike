@@ -1,0 +1,5 @@
+exact 0.1.0 (envelope 1; 57 verbs, 67 diagnostic ids)
+
+pass (exit 0) · exact 0.1.0 · 0 ms
+receipt: exact --version
+input:   {"args":{},"flags":{"help":false,"json":false,"strict":false},"host":null,"target":null}

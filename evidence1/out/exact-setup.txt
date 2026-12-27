@@ -1,0 +1,11 @@
+setup (x86_64-unknown-linux-gnu)
+  web ready (local-no-platform-sdk)
+  ios unavailable — x86_64-unknown-linux-gnu builds iOS via a configured LLP 1172.010 E1 remote prebuilt host
+  macos unavailable — macOS builds require an Apple Silicon macOS host with Xcode
+  linux unavailable — install the matching Linux toolchain and GTK 4 for /home/runner/.cargo/bin/exact-linux-desktop
+  windows unavailable — Running and building need Windows on x64. `exact check windows` works on any computer.
+  android ready (local-android-sdk)
+
+pass (exit 0) · exact 0.1.0 · 64 ms
+receipt: exact setup
+input:   {"args":{},"flags":{"check":false,"help":false,"json":false,"strict":false},"host":null,"target":null}

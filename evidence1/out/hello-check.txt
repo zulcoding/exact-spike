@@ -1,0 +1,5 @@
+app.contract: ok
+
+pass (exit 0) · exact 0.1.0 · 4 ms
+receipt: exact check app.contract
+input:   {"args":{"host-pack":null,"profile":null,"sdk":null,"stdin-as":null},"flags":{"grammar-textmate":false,"grammar-treesitter":false,"help":false,"json":false,"overlays-stdin":false,"release":false,"stdin":false,"strict":false,"unsigned":false},"host":null,"target":"app.contract"}

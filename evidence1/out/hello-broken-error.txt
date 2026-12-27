@@ -1,0 +1,9 @@
+error[check.finding] finding: Contract compiler check reported an error
+  [lower-unknown-tag] unknown tag `textt`; did you mean `text`?
+  at        /tmp/broken.contract:3:5 (bytes 29..34)
+  actual    [lower-unknown-tag]
+  doc       diag/REFERENCE.md#check.finding
+
+findings (exit 1) · exact 0.1.0 · 0 ms
+receipt: exact check /tmp/broken.contract
+input:   {"args":{"host-pack":null,"profile":null,"sdk":null,"stdin-as":null},"flags":{"grammar-textmate":false,"grammar-treesitter":false,"help":false,"json":false,"overlays-stdin":false,"release":false,"stdin":false,"strict":false,"unsigned":false},"host":null,"target":"/tmp/broken.contract"}

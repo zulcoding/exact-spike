@@ -33,8 +33,8 @@ jobs:
           echo "ANDROID_HOME=$ANDROID_HOME ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
           ls $ANDROID_HOME || true
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
-          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;36.0.0" "ndk;27.2.12479018" 2>&1 | tail -5
-          which kotlinc || (curl -sL -o /tmp/kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v2.2.10/kotlin-compiler-2.2.10.zip && unzip -q /tmp/kotlin.zip -d /tmp && echo "/tmp/kotlinc/bin" >> $GITHUB_PATH)
+          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;37.0.0" "ndk;27.2.12479018" 2>&1 | tail -5
+          which kotlinc || (curl -sL -o /tmp/kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v2.2.21/kotlin-compiler-2.2.21.zip && unzip -q /tmp/kotlin.zip -d /tmp && echo "/tmp/kotlinc/bin" >> $GITHUB_PATH)
           ls $ANDROID_HOME/ndk || true
       - name: Cache cargo
         uses: actions/cache@v4
@@ -98,7 +98,7 @@ jobs:
           echo "APK=$APK APK_BYTES=$(stat -c%s $APK)" | tee -a $GITHUB_STEP_SUMMARY
           unzip -l $APK | head -40
           unzip -l $APK | grep -oE 'lib/[^/]+' | sort -u || true
-          $ANDROID_HOME/build-tools/36.0.0/aapt dump badging $APK 2>/dev/null | head -5 || true
+          $ANDROID_HOME/build-tools/37.0.0/aapt dump badging $APK 2>/dev/null | head -5 || true
       - name: Upload evidence
         if: always()
         uses: actions/upload-artifact@v4

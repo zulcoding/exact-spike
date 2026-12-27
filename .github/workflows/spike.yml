@@ -34,7 +34,7 @@ jobs:
           ls $ANDROID_HOME || true
           yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses >/dev/null 2>&1 || true
           $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-36" "build-tools;37.0.0" "ndk;27.2.12479018" 2>&1 | tail -5
-          which kotlinc || (curl -sL -o /tmp/kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v2.2.21/kotlin-compiler-2.2.21.zip && unzip -q /tmp/kotlin.zip -d /tmp && echo "/tmp/kotlinc/bin" >> $GITHUB_PATH)
+          curl -sL -o /tmp/kotlin.zip https://github.com/JetBrains/kotlin/releases/download/v2.2.21/kotlin-compiler-2.2.21.zip && unzip -q /tmp/kotlin.zip -d /tmp && echo "/tmp/kotlinc/bin" >> $GITHUB_PATH && /tmp/kotlinc/bin/kotlinc -version
           ls $ANDROID_HOME/ndk || true
       - name: Cache cargo
         uses: actions/cache@v4
